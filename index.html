@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Business Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: hsl(184, 99%, 49%);
+        }
+        .container {
+            width: 400px;
+            margin: 60px auto;
+            background-color: #00ccff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Business Registration Form</h2>
+
+    <form>
+        <label>Business Name</label>
+        <input type="text" required>
+
+        <label>Owner Name</label>
+        <input type="text" required>
+
+        <label>Email Address</label>
+        <input type="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" required>
+
+        <label>Country of Origin</label>
+        <select required>
+            <option value="">-- Select Country --</option>
+            <option>Kenya</option>
+            <option>Uganda</option>
+            <option>Tanzania</option>
+            <option>Rwanda</option>
+            <option>Nigeria</option>
+            <option>South Africa</option>
+            <option>United States</option>
+            <option>United Kingdom</option>
+            <option>Other</option>
+        </select>
+
+        <button type="submit">Register Business</button>
+    </form>
+</div>
+
+</body>
+</html>
